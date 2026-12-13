@@ -1,0 +1,21 @@
+{
+  "baseline_approval_rate": 0.01,
+  "baseline_accuracy": 0.918,
+  "baseline_roc_auc": 0.5807,
+  "numeric_means": {
+    "age": 42.7793,
+    "annual_income": 58512.357,
+    "credit_score": 684.48,
+    "debt_to_income": 0.3046,
+    "loan_amount": 20538.4512,
+    "employment_years": 4.9569
+  },
+  "numeric_stds": {
+    "age": 14.2463,
+    "annual_income": 27657.4476,
+    "credit_score": 55.0144,
+    "debt_to_income": 0.1129,
+    "loan_amount": 13446.8048,
+    "employment_years": 5.0539
+  }
+}
